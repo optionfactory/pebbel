@@ -2,7 +2,7 @@
 schema_version: 1
 name: "pebbel"
 type: library
-lifecycle: end-of-life
+lifecycle: unmaintained
 stewards:
   - Francesco Degrassi
   - Roberto Ferranti
